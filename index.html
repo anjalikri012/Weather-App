@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background">
+
+        <main class="dashboard">
+
+            <!-- Search Section -->
+            <header class="search-section">
+                <div class="search-box">
+                    <input type="text" id="cityInput"
+                        placeholder="Search city...">
+                    <button id="searchBtn">⌕</button>
+                </div>
+
+                <button id="locationBtn">➤</button>
+                <button id="unitBtn">°C</button>
+            </header>
+
+            <!-- Air Quality -->
+            <section class="air-quality card">
+                <h3>Air Quality</h3>
+                <div class="air-data">
+                    <div>
+                        <h2 id="aqi">--</h2>
+                        <p>OpenWeather AQI (1-5)</p>
+                    </div>
+                    <div>
+                        <h2 id="pm25">--</h2>
+                        <p>PM2.5</p>
+                    </div>
+                    <div>
+                        <h2 id="pm10">--</h2>
+                        <p>PM10</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Current Weather -->
+            <section class="current-weather card">
+
+                <h2 id="cityName">City Name</h2>
+                <p id="date">Date</p>
+
+                <h1 id="temperature">--°</h1>
+                <p id="feelsLike">Feels like --°</p>
+
+                <img id="weatherIcon" src="" alt="Weather Icon">
+
+                <h3 id="weatherDescription">Weather Condition</h3>
+
+                <div class="high-low">
+                    <span id="highTemp">H: --°</span>
+                    <span id="lowTemp">L: --°</span>
+                </div>
+
+            </section>
+
+            <!-- Hourly Forecast -->
+            <section class="hourly-forecast card">
+                <h3>◷ HOURLY FORECAST</h3>
+                <div class="hourly-container" id="hourlyContainer">
+                    <!-- JavaScript will add hourly data -->
+                </div>
+            </section>
+
+            <!-- Smart Clothing -->
+            <section class="smart-clothing card">
+                <h3>SMART CLOTHING</h3>
+                <p id="clothing">Weather-based clothing suggestion</p>
+            </section>
+
+            <!-- Rainfall -->
+            <section class="rainfall card">
+                <h3>RAIN FALL</h3>
+                <h2 id="rainfall">-- mm</h2>
+                <p id="rainChance">Rain chance: --%</p>
+            </section>
+
+            <!-- Humidity -->
+            <section class="humidity card">
+                <h3>HUMIDITY</h3>
+                <h2 id="humidity">--%</h2>
+                <p>Humidity level</p>
+            </section>
+
+            <!-- Wind -->
+            <section class="wind card">
+                <h3>WIND</h3>
+                <h2 id="wind">-- km/h</h2>
+                <p>Wind Speed</p>
+            </section>
+
+            <!-- UV Index -->
+            <section class="uv-index card">
+                <h3>UV INDEX</h3>
+                <h2 id="uv">--</h2>
+                <p id="uvStatus">UV Level</p>
+            </section>
+
+            <!-- Sun Phase -->
+            <section class="sun-phase card">
+                <h3>SUN PHASE</h3>
+                <h2 id="sunrise">--:-- AM</h2>
+                <p>Sunrise</p>
+                <p id="sunset">Sunset: --:-- PM</p>
+            </section>
+
+            <!-- Cloud Cover -->
+            <section class="cloud-cover card">
+                <h3>CLOUD COVER</h3>
+                <h2 id="clouds">--%</h2>
+                <p>Cloudiness</p>
+            </section>
+
+            <p id="errorMessage"></p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
